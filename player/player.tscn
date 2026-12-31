@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://lfb723lbibx1"]
+
+[ext_resource type="PackedScene" uid="uid://bcoxiclp83ks1" path="res://player/simple_gun/gun_model.glb" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://bsibvrhcd631f" path="res://player/player.gd" id="1_rkbax"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_noarx"]
+radius = 0.63623047
+height = 1.8940735
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_gmctb"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kqu6x"]
+size = Vector3(0.16081384, 0.17116089, 1.4801636)
+
+[node name="player" type="CharacterBody3D" unique_id=1542836974]
+script = ExtResource("1_rkbax")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=652262109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0334175, 0)
+shape = SubResource("CapsuleShape3D_noarx")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=276286815]
+unique_name_in_owner = true
+transform = Transform3D(0.99999976, 0, 0, 0, 1.3783071, 0, 0, 0, 1.2570329, -0.026235938, 1.8285798, -0.18270533)
+fov = 117.32827
+
+[node name="gun_model" parent="Camera3D" unique_id=1842203893 instance=ExtResource("1_oul6g")]
+transform = Transform3D(0.5598881, -0.010791691, 0, 0.010831575, 0.5578265, 0, 0, 0, -0.43683496, 0.5156077, -0.24141298, -0.39142632)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=368663162]
+transform = Transform3D(0.9996422, -0.016282775, 0.02122035, 0.015221917, 0.9986715, 0.049228903, -0.021993754, -0.04888827, 0.99856204, -0.01786719, 1.0958484, -0.053645406)
+visible = false
+mesh = SubResource("CapsuleMesh_gmctb")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=309757869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.042819485, 1.5907234, -0.92592597)
+visible = false
+mesh = SubResource("BoxMesh_kqu6x")
