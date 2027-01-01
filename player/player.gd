@@ -11,7 +11,7 @@ func _unhandled_input(event):
 		rotation_degrees.y -= event.relative.x * 0.2
 		%Camera3D.rotation_degrees.x -= event.relative.y *0.1
 		%Camera3D.rotation_degrees.x = clamp(
-			%Camera3D.rotation_degrees.x, -50, 55
+			%Camera3D.rotation_degrees.x, -70, 75
 		)
 		
 	elif event.is_action_pressed("ui_cancel"):
@@ -21,7 +21,7 @@ func _unhandled_input(event):
 	
 
 func _physics_process(delta):
-	const SPEED = 5
+	const SPEED = 6
 	
 	var input_direction_2D = Input.get_vector(
 		"move_left", "move_right", "move_front", "move_back"
@@ -38,7 +38,7 @@ func _physics_process(delta):
 	
 	velocity.y -= 20.0*delta
 	if Input.is_action_just_pressed("jump") and is_on_floor():
-		velocity.y = 10.0
+		velocity.y = 12.0
 	elif Input.is_action_just_released("jump") and velocity.y > 0.0:
 		velocity.y = 0.0
 	

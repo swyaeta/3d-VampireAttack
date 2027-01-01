@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b56k86iy0rpub"]
+
+[ext_resource type="PackedScene" uid="uid://bm5ekhbowgt00" path="res://player/projectile/projectile_3d.tscn" id="1_iqmkv"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_q3xvf"]
+radius = 1.0
+
+[node name="Fire3D" type="Area3D" unique_id=853381905]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=238154146]
+transform = Transform3D(0.10917501, 0, 0, 0, 0.1009019, 0, 0, 0, 0.15331681, 0, 0, 0)
+shape = SubResource("SphereShape3D_q3xvf")
+
+[node name="projectile3D" parent="." unique_id=453268734 instance=ExtResource("1_iqmkv")]
+transform = Transform3D(0.297, 0, 0, 0, -0.2779128, 0, 0, 0, 0.5313, 0, 0, 0)
