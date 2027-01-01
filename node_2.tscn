@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dmjcukd2ivj8"]
+
+[ext_resource type="PackedScene" uid="uid://mn7lswqi7rrl" path="res://mob/bat/bat_model.glb" id="1_yj20n"]
+
+[node name="Node3D" type="Node3D" unique_id=1254481693]
+
+[node name="bat_model" parent="." unique_id=1054209191 instance=ExtResource("1_yj20n")]
+transform = Transform3D(0.97377324, 0, 0.22752072, 0, 1, 0, -0.22752072, 0, 0.97377324, -0.12557852, -0.017047524, -0.5111029)
