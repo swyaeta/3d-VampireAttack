@@ -43,3 +43,8 @@ func _physics_process(delta):
 		velocity.y = 0.0
 	
 	move_and_slide()
+
+
+
+func shoot_bullet():
+	

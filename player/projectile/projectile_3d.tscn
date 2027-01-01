@@ -3,13 +3,13 @@
 [ext_resource type="PackedScene" uid="uid://bydvh7s1bv0yc" path="res://player/projectile/projectile_model.glb" id="1_ndq6i"]
 [ext_resource type="Shader" uid="uid://b4wc5wsyakc0a" path="res://player/projectile/projectile.gdshader" id="2_chfaf"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_chfaf"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ndq6i"]
 render_priority = 0
 shader = ExtResource("2_chfaf")
-shader_parameter/tail_color = Color(1, 0.90999997, 0.7, 1)
-shader_parameter/head_color = Color(1, 1, 1, 1)
+shader_parameter/tail_color = Color(1.455293, 1.3081552, 0.62667435, 1)
+shader_parameter/head_color = Color(1.3602053, 1.3602053, 1.3602053, 1)
 
-[node name="projectile3D" unique_id=453268734 instance=ExtResource("1_ndq6i")]
+[node name="Projectile3D" unique_id=453268734 instance=ExtResource("1_ndq6i")]
 
 [node name="Projectile" parent="." index="0" unique_id=1607163894]
-material_override = SubResource("ShaderMaterial_chfaf")
+material_override = SubResource("ShaderMaterial_ndq6i")

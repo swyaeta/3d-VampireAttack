@@ -3,47 +3,28 @@
 [ext_resource type="PackedScene" uid="uid://bcoxiclp83ks1" path="res://player/simple_gun/gun_model.glb" id="1_oul6g"]
 [ext_resource type="Script" uid="uid://bsibvrhcd631f" path="res://player/player.gd" id="1_rkbax"]
 [ext_resource type="Texture2D" uid="uid://n2ifknjwr0jw" path="res://player/reticle.png" id="3_g1dw6"]
-[ext_resource type="PackedScene" uid="uid://b56k86iy0rpub" path="res://player/fire_3d.tscn" id="3_yw30f"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_noarx"]
 radius = 0.63623047
 height = 1.8940735
 
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_gmctb"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_kqu6x"]
-size = Vector3(0.16081384, 0.17116089, 1.4801636)
-
 [node name="player" type="CharacterBody3D" unique_id=1542836974]
 script = ExtResource("1_rkbax")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=652262109]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0334175, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017163187, 1.0347046, 0)
 shape = SubResource("CapsuleShape3D_noarx")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=276286815]
 unique_name_in_owner = true
-transform = Transform3D(0.99999976, 0, 0, 0, 1.3783071, 0, 0, 0, 1.2570329, -0.026235938, 1.8285798, -0.18270533)
+transform = Transform3D(0.99685645, 0.009008983, 0.0992506, -0.0065158587, 1.3782778, -0.0006487422, -0.078957915, -5.820766e-11, 1.2531084, 0.18865402, 1.8285798, -0.2702225)
 fov = 117.32827
 
 [node name="gun_model" parent="Camera3D" unique_id=1842203893 instance=ExtResource("1_oul6g")]
-transform = Transform3D(0.5598881, -0.010791691, 0, 0.010831575, 0.5578265, 0, 0, 0, -0.43683496, 0.5156077, -0.24141298, -0.39142632)
+transform = Transform3D(0.5598881, -0.010791691, 0, 0.010831575, 0.5578265, 0, 0, 0, -0.43683496, 0.31962705, -0.24520442, -0.39142632)
 
 [node name="Marker3D" type="Marker3D" parent="Camera3D" unique_id=1632330275]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5112941, -0.21295166, -0.60984904)
-
-[node name="Fire3D" parent="Camera3D/Marker3D" unique_id=853381905 instance=ExtResource("3_yw30f")]
-transform = Transform3D(-0.1316863, -0.08277816, 0.9878292, -0.010938287, 0.99656814, 0.08205228, -0.99123114, 0, -0.1321398, 0, 0, -0.18665314)
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=368663162]
-transform = Transform3D(0.9996422, -0.016282775, 0.02122035, 0.015221917, 0.9986715, 0.049228903, -0.021993754, -0.04888827, 0.99856204, -0.01786719, 1.0958484, -0.053645406)
-visible = false
-mesh = SubResource("CapsuleMesh_gmctb")
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=309757869]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.042819485, 1.5907234, -0.92592597)
-visible = false
-mesh = SubResource("BoxMesh_kqu6x")
+transform = Transform3D(1.1946634, 0, 0, 0, 0.9064692, 0, 0, 0, 1.3129733, 0.5112941, -0.21295166, -0.501139)
 
 [node name="Reticle" type="TextureRect" parent="." unique_id=1866761420]
 anchors_preset = 8
