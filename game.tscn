@@ -1,15 +1,67 @@
 [gd_scene format=3 uid="uid://cq5pywfn10yop"]
 
 [ext_resource type="PackedScene" uid="uid://lfb723lbibx1" path="res://player/player.tscn" id="1_80nbo"]
+[ext_resource type="Texture2D" uid="uid://bw3otagmts81y" path="res://level/checkboard.png" id="1_e2o6t"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0ku8x"]
+albedo_color = Color(0.98079807, 1, 0.6645898, 1)
+albedo_texture = ExtResource("1_e2o6t")
+uv1_triplanar = true
+
+[sub_resource type="Environment" id="Environment_e2o6t"]
+background_mode = 1
+background_color = Color(0.45, 0, 0.17249994, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.48, 0.45279998, 0.31679997, 1)
+tonemap_mode = 2
+fog_enabled = true
+fog_light_color = Color(0.41, 0.028699996, 0.18757494, 1)
+fog_density = 0.05
+fog_height = -0.4
+fog_height_density = 0.554
 
 [node name="game" type="Node3D" unique_id=554559661]
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=440984008]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3, 0)
-size = Vector3(7, 5, 8)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, -2.5)
+smoothing_angle = 39.5
+use_collision = true
+size = Vector3(16, 9, 17)
+material = SubResource("StandardMaterial3D_0ku8x")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=935711643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 18.5)
+smoothing_angle = 39.5
+use_collision = true
+size = Vector3(16, 9, 13)
+material = SubResource("StandardMaterial3D_0ku8x")
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=314979839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 43.5)
+smoothing_angle = 39.5
+use_collision = true
+size = Vector3(16, 9, 13)
+material = SubResource("StandardMaterial3D_0ku8x")
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1626576318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 70.5)
+smoothing_angle = 39.5
+use_collision = true
+size = Vector3(16, 9, 13)
+material = SubResource("StandardMaterial3D_0ku8x")
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=925590636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5, 96.5)
+smoothing_angle = 39.5
+use_collision = true
+size = Vector3(16, 9, 13)
 material = SubResource("StandardMaterial3D_0ku8x")
 
 [node name="player" parent="." unique_id=1542836974 instance=ExtResource("1_80nbo")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+transform = Transform3D(0.09920376, 0.27604595, 0.956011, 0.019433247, 0.96002966, -0.27922288, -0.9948774, 0.04627835, 0.0898741, 0, -1, -1)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=214779581]
+transform = Transform3D(0.9330127, 0.25000003, 0.2588191, -0.08709681, -0.5409757, 0.83651626, 0.3491439, -0.80302274, -0.48296297, 5.115404, 12.194534, 4.626711)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1916008452]
+environment = SubResource("Environment_e2o6t")
